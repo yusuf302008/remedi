@@ -2,33 +2,23 @@ import { ExperienceType } from "@/types"
 
 export const experiences: ExperienceType[] = [
   {
-    title: "Culture Advocate",
-    year: "2024",
-    desc: "Aktif dalam kegiatan sosial dan budaya."
-  },
-  {
-    title: "Public Speaker",
-    year: "2024",
-    desc: "Pembicara dan pemteri dalam berbagai event."
-  },
-  {
-    title: "Creative Content",
+    title: "Panitia Diesnatalis",
     year: "2025",
-    desc: "Personal Branding melalui kemampuan dan potensi."
+    desc: "Aktif dalam kegiatan Kepanitian."
   },
   {
-    title: "Judges",
-    year: "2025",
-    desc: "Juri dalam kegiatan kompetisi Non-Akademik."
-  },
-  {
-    title: "Mentor",
-    year: "2026",
-    desc: "Mentor dalam kegiatan kompetisi serta pengembangan potensiNon-Akademik."
+    title: "Best Idea",
+    year: "2023",
+    desc: "Menjadi Best Idea SHI."
   },
   {
     title: "Manager Sosial Media",
     year: "2026",
-    desc: "Mengelola strategi melalui Konten Visual dan konten untuk kompetisi."
+    desc: "Mengelola strategi melalui Konten Visual dan konten untuk organisasi."
+  },
+  {
+    title: "Manager Sosial Media PIK-R",
+    year: "2024",
+    desc: "Mengelola strategi melalui Konten Visual dan konten untuk organisasi."
   },
 ]

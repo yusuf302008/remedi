@@ -33,22 +33,22 @@ export default function Contact() {
           <input
             type="text"
             placeholder="Your Name"
-            className="w-full border p-4 rounded-2xl focus:outline-purple-500"
+            className="w-full border p-4 rounded-2xl focus:outline-red-400"
           />
 
           <input
             type="email"
             placeholder="Your Email"
-            className="w-full border p-4 rounded-2xl focus:outline-purple-500"
+            className="w-full border p-4 rounded-2xl focus:outline-red-400"
           />
 
           <textarea
             rows={5}
             placeholder="Your Message"
-            className="w-full border p-4 rounded-2xl focus:outline-purple-500"
+            className="w-full border p-4 rounded-2xl focus:outline-red-400"
           />
 
-          <button className="gradient text-white px-8 py-4 rounded-2xl hover:scale-105 duration-300">
+          <button className="bg-red-400 text-white px-8 py-4 rounded-2xl hover:scale-105 duration-300">
             Send Message
           </button>
 

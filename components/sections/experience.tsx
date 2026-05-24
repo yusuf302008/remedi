@@ -27,7 +27,7 @@ export default function Experience() {
                 {item.title}
               </h3>
 
-              <p className="text-purple-600 mb-4">
+              <p className="text-red-600 mb-4">
                 {item.year}
               </p>
 

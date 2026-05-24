@@ -18,19 +18,16 @@ export default function Hero() {
 
           <h1 className="text-5xl md:text-6xl font-bold leading-tight mb-6">
             Hello, I’m
-            <span className="block text-purple-600">
-              Mochamad Deksa Putra Pratama
+            <span className="block text-red-400">
+              Coulava Illona Rahmawati
             </span>
           </h1>
 
           <p className="text-gray-600 text-lg mb-8">
-            Social advocate, Ambassador,
-            and Digital Branding Enthusiast.
+            Frontend Developer with a passion for creating beautiful and functional web applications. I specialize in React and Next.js, and I’m always eager to learn new technologies and improve my skills.
           </p>
 
-          <button className="gradient text-white px-8 py-4 rounded-2xl hover:scale-105 duration-300">
-            Explore More
-          </button>
+          
 
         </motion.div>
 
@@ -44,7 +41,7 @@ export default function Hero() {
           <div className="bg-white p-4 rounded-3xl shadow-xl">
 
             <Image
-              src="/Deksa Profile.png"
+              src="/ody.jpeg"
               alt="profile"
               width={350}
               height={350}
