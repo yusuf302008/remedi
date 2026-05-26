@@ -48,7 +48,7 @@ export default function Contact() {
             className="w-full border p-4 rounded-2xl focus:outline-red-400"
           />
 
-          <button className="bg-red-400 text-white px-8 py-4 rounded-2xl hover:scale-105 duration-300">
+          <button className="bg-blue-500 text-white px-8 py-4 rounded-2xl hover:scale-105 duration-300">
             Send Message
           </button>
 

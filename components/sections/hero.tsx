@@ -18,8 +18,8 @@ export default function Hero() {
 
           <h1 className="text-5xl md:text-6xl font-bold leading-tight mb-6">
             Hello, I’m
-            <span className="block text-red-400">
-              Coulava Illona Rahmawati
+            <span className="block text-blue-500">
+              Muhammad yusuf mustofa
             </span>
           </h1>
 
@@ -41,7 +41,7 @@ export default function Hero() {
           <div className="bg-white p-4 rounded-3xl shadow-xl">
 
             <Image
-              src="/ody.jpeg"
+              src="/yusuf.jpeg"
               alt="profile"
               width={350}
               height={350}
